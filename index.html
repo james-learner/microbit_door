@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classified Terminal</title>
+    <style>
+        body {
+            background-color: #0a0a0a;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: #33ff33;
+            font-family: 'Courier New', Courier, monospace;
+            overflow: hidden;
+        }
+
+        /* The Heavy Steel Door */
+        .vault-door {
+            width: 95vw;
+            max-width: 650px;
+            height: 90vh;
+            background: #222;
+            border: 12px solid #111;
+            border-radius: 8px;
+            position: relative;
+            box-shadow: 0 0 60px rgba(0,0,0,1), inset 0 0 100px rgba(0,0,0,0.8);
+            display: flex;
+            flex-direction: column;
+            border-style: outset;
+        }
+
+        /* Centered Terminal Window */
+        .terminal-window {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 85%;
+            /* Fixed height to force the Micro:bit into the middle */
+            height: 550px; 
+            background: #000;
+            border: 4px solid #333;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 0 30px rgba(0, 255, 0, 0.05);
+        }
+
+        iframe {
+            width: 100%;
+            height: 120%; /* Slightly taller to cut off excess whitespace at bottom */
+            border: none;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .header-label {
+            position: absolute;
+            top: 20px;
+            width: 100%;
+            text-align: center;
+            letter-spacing: 6px;
+            color: #00ff00;
+            font-weight: bold;
+            text-shadow: 0 0 10px #00ff00;
+        }
+
+        .footer-label {
+            position: absolute;
+            bottom: 20px;
+            width: 100%;
+            text-align: center;
+            color: #444;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+        }
+
+        /* Industrial Bolts */
+        .bolt {
+            width: 15px;
+            height: 15px;
+            background: #333;
+            border-radius: 50%;
+            position: absolute;
+            border: 1px solid #000;
+        }
+        .tl { top: 10px; left: 10px; }
+        .tr { top: 10px; right: 10px; }
+        .bl { bottom: 10px; left: 10px; }
+        .br { bottom: 10px; right: 10px; }
+    </style>
+</head>
+<body>
+
+<div class="vault-door">
+    <div class="bolt tl"></div>
+    <div class="bolt tr"></div>
+    <div class="bolt bl"></div>
+    <div class="bolt br"></div>
+
+    <div class="header-label">ACCESS POINT 01</div>
+
+    <div class="terminal-window">
+        <iframe 
+            src="https://makecode.microbit.org/---run?id=S19565-62126-55024-79539" 
+            allowfullscreen="allowfullscreen" 
+            sandbox="allow-popups allow-forms allow-scripts allow-same-origin">
+        </iframe>
+    </div>
+
+    <div class="footer-label">AUTHENTICATION REQUIRED</div>
+</div>
+
+</body>
+</html>
